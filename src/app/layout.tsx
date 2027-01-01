@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import CustomCursor from "@/app/components/CustomCursor";
+import CustomCursor from from "@/app/components/CustomCursor";
 
 export const metadata: Metadata = {
   title: "Sivasankaran — Full Stack Developer | Projects & Education",
