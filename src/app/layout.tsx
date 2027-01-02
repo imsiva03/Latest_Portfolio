@@ -4,7 +4,7 @@ import CustomCursor from "@/app/components/CustomCursor";
 
 export const metadata: Metadata = {
   title: "Sivasankaran — Full Stack Developer | Projects & Education",
-  description: "Sivasankaran's developer portfolio: React, Next.js, TypeScript, web projects, education, and freelance experience. Get in touch about software development opportunities.",
+  description: "Sivasankaran's ,mani developer portfolio: React, Next.js, TypeScript, web projects, education, and freelance experience. Get in touch about software development opportunities.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
